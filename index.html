@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-label="Calculator">
+      <div class="brand">
+        <span>CALC</span>
+        <span class="brand-dot"></span>
+      </div>
+
+      <div class="display" aria-live="polite">
+        <div id="formula" class="formula"></div>
+        <div id="display" class="result">0</div>
+      </div>
+
+      <div class="keys">
+        <button id="clear" class="key key-wide key-function" type="button">AC</button>
+        <button id="divide" class="key key-operation" type="button" data-operation="/">÷</button>
+        <button id="multiply" class="key key-operation" type="button" data-operation="*">×</button>
+
+        <button id="seven" class="key" type="button" data-number="7">7</button>
+        <button id="eight" class="key" type="button" data-number="8">8</button>
+        <button id="nine" class="key" type="button" data-number="9">9</button>
+        <button id="subtract" class="key key-operation" type="button" data-operation="-">−</button>
+
+        <button id="four" class="key" type="button" data-number="4">4</button>
+        <button id="five" class="key" type="button" data-number="5">5</button>
+        <button id="six" class="key" type="button" data-number="6">6</button>
+        <button id="add" class="key key-operation" type="button" data-operation="+">+</button>
+
+        <button id="one" class="key" type="button" data-number="1">1</button>
+        <button id="two" class="key" type="button" data-number="2">2</button>
+        <button id="three" class="key" type="button" data-number="3">3</button>
+        <button id="equals" class="key key-equals" type="button">=</button>
+
+        <button id="zero" class="key key-zero" type="button" data-number="0">0</button>
+        <button id="decimal" class="key" type="button">.</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
